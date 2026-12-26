@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>웹사이트가 닫힌 이유</title>
+<style>
+  :root {
+    --bg-color: #0d0d0f;
+    --card-bg: #16161a;
+    --border-color: #27272e;
+    --text-primary: #f4f4f6;
+    --text-secondary: #a1a1aa;
+    --text-muted: #71717a;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html, body {
+    min-height: 100%;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Pretendard", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrapper {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 64px 24px 80px;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 20px;
+  }
+
+  header {
+    margin-bottom: 44px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 32px;
+  }
+
+  header h1 {
+    font-size: clamp(28px, 4.5vw, 40px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+  }
+
+  header p {
+    font-size: clamp(15px, 2vw, 17px);
+    color: var(--text-secondary);
+    word-break: keep-all;
+  }
+
+  .reason-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .reason-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 28px 30px;
+  }
+
+  .reason-card h2 {
+    font-size: clamp(20px, 2.8vw, 24px);
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+    letter-spacing: -0.01em;
+  }
+
+  .reason-card p {
+    font-size: clamp(14.5px, 1.8vw, 16px);
+    color: var(--text-secondary);
+    word-break: keep-all;
+    margin-bottom: 12px;
+  }
+
+  .reason-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .guide-box {
+    margin-top: 36px;
+    padding: 24px 28px;
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    background-color: rgba(255, 255, 255, 0.02);
+  }
+
+  .guide-box h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+  }
+
+  .guide-box p {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    word-break: keep-all;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .back-btn {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--card-bg);
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .back-btn:hover {
+    background-color: #222228;
+    border-color: #3f3f46;
+  }
+
+  @media (max-width: 600px) {
+    .wrapper {
+      padding: 44px 20px 60px;
+    }
+    .reason-card {
+      padding: 22px 20px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <main class="wrapper">
+    <span class="badge">SERVICE NOTICE</span>
+
+    <header>
+      <h1>웹사이트가 닫힌 이유</h1>
+      <p>
+        현재 접속하신 웹사이트는 일시적으로 운영이 중단된 상태입니다.<br>
+        웹사이트가 닫힌 이유는 다음과 같습니다.
+      </p>
+    </header>
+
+    <section class="reason-list">
+      <article class="reason-card">
+        <h2>1. 업데이트 중</h2>
+        <p>
+          만약 해당 웹사이트가 새로운 기능 추가, 버그 수정, 또는 시스템 점검을 위해 업데이트 중이라면 관리자가 안정적인 작업을 위해 임시로 서버를 닫아둘 수 있습니다.
+        </p>
+        <p>
+          업데이트가 진행되는 동안에도 플레이를 원하신다면 관리자에게 문의하여 별도의 임시 링크를 달라고 요청해 주십시오. 확인 후 접속 가능한 경로를 안내해 드리겠습니다.
+        </p>
+      </article>
+
+      <article class="reason-card">
+        <h2>2. 서버가 사라짐</h2>
+        <p>
+          호스팅 환경 변경이나 예기치 못한 오류로 인해 기존 서버에 있던 실행 파일 및 데이터가 사라졌거나 경로가 유실된 경우가 있습니다.
+        </p>
+        <p>
+          이 경우 정상적인 페이지 로딩이 이루어지지 않으며, 관리자에게 해당 현상을 말씀해 주시면 파일 상태를 확인한 뒤 신속히 복구하고 고치도록 하겠습니다.
+        </p>
+      </article>
+    </section>
+
+    <div class="guide-box">
+      <h3>이용 안내</h3>
+      <p>
+        점검 및 복구 작업이 완료되면 기존 주소를 통해 다시 정상적으로 이용하실 수 있습니다. 빠른 시일 내에 원활한 환경을 제공해 드리겠습니다.
+      </p>
+    </div>
+
+    <footer>
+      <span>STATUS &middot; TEMPORARILY CLOSED</span>
+      <button type="button" class="back-btn" id="backBtn">&larr; 이전 화면으로 돌아가기</button>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('backBtn').addEventListener('click', function () {
+      // 1. 같은 탭에서 이동해 온 히스토리가 있으면 뒤로 가기
+      if (window.history.length > 1) {
+        window.history.back();
+        return;
+      }
+
+      // 2. 새 탭으로 열렸더라도 직전 페이지 주소(referrer)가 남아있으면 그 주소로 이동
+      if (document.referrer && document.referrer !== window.location.href) {
+        window.location.href = document.referrer;
+        return;
+      }
+
+      // 3. 새 탭(target="_blank")으로 열려 히스토리가 없을 경우 현재 창 닫기 시도
+      window.close();
+    });
+  </script>
+
+</body>
+</html>
